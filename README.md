@@ -6,7 +6,7 @@ Desenvolvedor em formação, cursando **Análise e Desenvolvimento de Sistemas**
 
 Meus projetos nascem de problemas reais: rotinas do meu trabalho como comprador, a organização dos arquivos do dia a dia e a agenda da igreja onde sirvo. Procuro escrever código claro, documentado e testado, pensado tanto para quem vai usar quanto para quem vai manter.
 
-Fora da programação, gosto de ler e escrevo literatura de cordel, que me ensinou o valor da clareza e da simplicidade.
+Fora da programação, gosto de ler e de ouvir música.
 
 **Atualmente:** construindo um chat em tempo real com WebSocket, Redis Pub/Sub e autenticação JWT.
 
@@ -15,13 +15,13 @@ Fora da programação, gosto de ler e escrevo literatura de cordel, que me ensin
 ### Tecnologias
 
 <table>
-  <tr><td><b>Linguagens</b></td><td>JavaScript / HTML / CSS</td></tr>
-  <tr><td><b>Back-end</b></td><td>Node.js / Firebase</td></tr>
-  <tr><td><b>Front-end</b></td><td>JavaScript puro, sem framework / Flexbox</td></tr>
-  <tr><td><b>Qualidade</b></td><td>Testes com <code>node:test</code> / Tipagem com JSDoc + TypeScript</td></tr>
-  <tr><td><b>Deploy e CI</b></td><td>Netlify / Vercel / GitHub Actions</td></tr>
-  <tr><td><b>Versionamento</b></td><td>Git / GitHub</td></tr>
-  <tr><td><b>Estudando</b></td><td>WebSocket / Redis / JWT / API do Gmail</td></tr>
+  <tr><td><b>Linguagens</b></td><td><img src="assets/icones/javascript.svg" width="16" height="16" alt="">&nbsp;JavaScript &nbsp;&nbsp; <img src="assets/icones/html5.svg" width="16" height="16" alt="">&nbsp;HTML &nbsp;&nbsp; <img src="assets/icones/css.svg" width="16" height="16" alt="">&nbsp;CSS</td></tr>
+  <tr><td><b>Back-end</b></td><td><img src="assets/icones/nodedotjs.svg" width="16" height="16" alt="">&nbsp;Node.js &nbsp;&nbsp; <img src="assets/icones/firebase.svg" width="16" height="16" alt="">&nbsp;Firebase</td></tr>
+  <tr><td><b>Front-end</b></td><td><img src="assets/icones/javascript.svg" width="16" height="16" alt="">&nbsp;JavaScript puro, sem framework &nbsp;&nbsp; <img src="assets/icones/css.svg" width="16" height="16" alt="">&nbsp;Flexbox</td></tr>
+  <tr><td><b>Qualidade</b></td><td><img src="assets/icones/testes.svg" width="16" height="16" alt="">&nbsp;Testes com <code>node:test</code> &nbsp;&nbsp; <img src="assets/icones/typescript.svg" width="16" height="16" alt="">&nbsp;Tipagem com JSDoc + TypeScript</td></tr>
+  <tr><td><b>Deploy e CI</b></td><td><img src="assets/icones/netlify.svg" width="16" height="16" alt="">&nbsp;Netlify &nbsp;&nbsp; <img src="assets/icones/vercel.svg" width="16" height="16" alt="">&nbsp;Vercel &nbsp;&nbsp; <img src="assets/icones/githubactions.svg" width="16" height="16" alt="">&nbsp;GitHub Actions</td></tr>
+  <tr><td><b>Versionamento</b></td><td><img src="assets/icones/git.svg" width="16" height="16" alt="">&nbsp;Git &nbsp;&nbsp; <img src="assets/icones/github.svg" width="16" height="16" alt="">&nbsp;GitHub</td></tr>
+  <tr><td><b>Estudando</b></td><td><img src="assets/icones/openjdk.svg" width="16" height="16" alt="">&nbsp;Java &nbsp;&nbsp; <img src="assets/icones/websocket.svg" width="16" height="16" alt="">&nbsp;WebSocket &nbsp;&nbsp; <img src="assets/icones/redis.svg" width="16" height="16" alt="">&nbsp;Redis &nbsp;&nbsp; <img src="assets/icones/jsonwebtokens.svg" width="16" height="16" alt="">&nbsp;JWT &nbsp;&nbsp; <img src="assets/icones/gmail.svg" width="16" height="16" alt="">&nbsp;API do Gmail</td></tr>
 </table>
 
 <br>
@@ -40,9 +40,9 @@ Fora da programação, gosto de ler e escrevo literatura de cordel, que me ensin
     <td width="50%" valign="top">
       <a href="https://github.com/lirar0757/portifolio"><b>Portfólio</b></a> · <a href="https://portifolio-gold-one.vercel.app/">ver o site</a>
       <br>
-      <sub>Site pessoal com apresentação, página "Sobre mim" e currículo. Meu primeiro projeto publicado, feito no início dos estudos de desenvolvimento web.</sub>
+      <sub>Site pessoal em página única. Na abertura, cartões em 3D espalhados se organizam em pilhas conforme a rolagem; cada seção tem a sua animação, e tudo funciona bem no celular. Reúne meus projetos, estudos, certificados e currículo.</sub>
       <br><br>
-      <code>HTML</code> <code>CSS</code> <code>Flexbox</code> <code>Vercel</code>
+      <code>JavaScript</code> <code>Three.js</code> <code>GSAP</code> <code>Vercel</code>
     </td>
   </tr>
 </table>
